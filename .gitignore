@@ -1,0 +1,7 @@
+
+.terraform/
+tfplan
+*.tfvars
+*.tfstate*
+
+.DS_Store
